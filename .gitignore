@@ -1,0 +1,39 @@
+# Ignore Unity's cache and build files
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Ignore asset store tools folder
+Assets/AssetStoreTools*
+
+# Ignore automatically generated files
+obj/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Ignore Unity crash reports
+sysinfo.txt
+
+# Ignore builds and packaged exports
+*.apk
+*.aab
+*.unitypackage
+
+# Ignore Rider / VS Code / Visual Studio settings
+.vscode/
+.idea/
+*.suo
+.ntvs
+*.njsproj
+*.sln.docstates
